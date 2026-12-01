@@ -1,10 +1,10 @@
 ## 💫 About Me:
-Hey! My name is Abner Ridigolo I hold a degree in Data Science from FIAP and currently work as a Data Engineering Intern at @Mission Brasil.
+Hey! My name is Abner Ridigolo! I hold a degree in Data Science from FIAP and currently work as a Data Engineering Intern at @Mission Brasil.
 
 I build data and AI solutions across **Data Engineering, Machine Learning, Deep Learning and Generative AI**: from ETL/ELT pipelines and Lakehouse architectures (Bronze, Silver, Gold) to batch and streaming processing, ML models, LLM apps, RAG and agentic systems.
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abner-ridigolo)
 
 ## 💻 Tech Stack:
 
@@ -80,9 +80,8 @@ I build data and AI solutions across **Data Engineering, Machine Learning, Deep 
 
 ## 📊 GitHub Stats:
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=SEU_USUARIO&theme=dark&background=1F2A37&ring=3FB97F&fire=3FB97F&currStreakLabel=3FB97F&sideLabels=3FB97F&currStreakNum=3FB97F&sideNums=3FB97F&dates=FFFFFF&stroke=4B5563)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=AbnerRidigolo&theme=dark&background=1F2A37&ring=3FB97F&fire=3FB97F&currStreakLabel=3FB97F&sideLabels=3FB97F&currStreakNum=3FB97F&sideNums=3FB97F&dates=FFFFFF&stroke=4B5563)](https://git.io/streak-stats)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=dark&bg_color=1F2A37&title_color=3FB97F&text_color=FFFFFF&layout=compact&langs_count=8&hide_border=false)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbnerRidigolo&theme=github_dark" height="180" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbnerRidigolo&theme=github_dark" height="180" />
 
-### 🔝 Top Contributed Repo
-![Top Contributed Repos](https://github-contributor-stats.vercel.app/api?username=SEU_USUARIO&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbnerRidigolo&theme=github_dark" height="180" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AbnerRidigolo&theme=github_dark&utcOffset=-3" height="180" />
