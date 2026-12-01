@@ -1,5 +1,5 @@
 ## 💫 About Me:
-Hey! My name is SEU NOME! I hold a degree in Data Science from FIAP and currently work as a Data Engineering Intern at @Mission Brasil.
+Hey! My name is Abner Ridigolo I hold a degree in Data Science from FIAP and currently work as a Data Engineering Intern at @Mission Brasil.
 
 I build data and AI solutions across **Data Engineering, Machine Learning, Deep Learning and Generative AI**: from ETL/ELT pipelines and Lakehouse architectures (Bronze, Silver, Gold) to batch and streaming processing, ML models, LLM apps, RAG and agentic systems.
 
